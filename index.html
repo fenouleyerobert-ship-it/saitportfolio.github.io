@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Екатерина Волкова | Профессиональный фотограф-портретист в Москве</title>
+    <meta name="description" content="Профессиональная фотосъёмка портретов, свадебных и семейных мероприятий в Москве. Более 7 лет опыта, индивидуальный подход, гарантия качества.">
+    <meta name="keywords" content="фотограф Москва, свадебный фотограф, семейная фотосессия, портретная съемка, профессиональный фотограф">
+    <meta name="author" content="Екатерина Волкова">
+    <link rel="canonical" href="https://photography.ru/">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Skip link для быстрой навигации -->
+    <a href="#main-content" class="skip-link" id="skip-link">
+        Перейти к основному содержанию
+    </a>
+
+    <!-- Адаптивный навбар Bootstrap 5 -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNavbar">
+        <div class="container">
+            <!-- Логотип -->
+            <a class="navbar-brand" href="#home" aria-label="Перейти на главную страницу - Фотография">
+                <i class="fas fa-camera logo-icon" aria-hidden="true"></i>
+                <span class="logo-text">Фото<span>Графия</span></span>
+            </a>
+
+            <!-- Бургер-меню для мобильных -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+                    aria-controls="navbarContent" aria-expanded="false" aria-label="Переключить навигацию">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Контент навбара -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <!-- Основная навигация -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" aria-current="page">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Портфолио</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Галерея</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Услуги</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Контакты</a>
+                    </li>
+                </ul>
+
+                <!-- Кнопка CTA -->
+                <a href="#contact" class="btn navbar-cta-btn" aria-label="Записаться на фотосессию">
+                    <i class="fas fa-calendar-check me-2" aria-hidden="true"></i>
+                    Записаться
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Остальной контент страницы -->
+    <main id="main-content" role="main" tabindex="-1">
+        <!-- ОПТИМИЗИРОВАННАЯ HERO-СЕКЦИЯ ДЛЯ МОБИЛЬНЫХ -->
+        <section id="home" class="hero-section" aria-labelledby="hero-heading">
+            <!-- Затемнение для лучшей читаемости -->
+            <div class="hero-overlay"></div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Заголовок - крупный, но помещается в 1-2 строки -->
+                    <h1 id="hero-heading" class="hero-title hero-animate">
+                        Профессиональный фотограф
+                    </h1>
+                    
+                    <!-- Подзаголовок - только самая суть -->
+                    <p class="hero-subtitle hero-animate hero-delay-1">
+                        Создаю живые эмоциональные фотографии, которые останутся с вами навсегда
+                    </p>
+                    
+                    <!-- Промо-баннер с акцией -->
+                    <div class="hero-promo hero-animate hero-delay-2" role="note">
+                        <i class="fas fa-gift me-2"></i>При заказе двух фотосессий - третья в подарок!
+                    </div>
+                    
+                    <!-- Кнопка CTA - оптимального размера для touch -->
+                    <a href="#contact" class="hero-cta-btn hero-animate hero-delay-3" aria-label="Записаться на фотосессию">
+                        <i class="fas fa-camera me-2"></i>Записаться на съёмку
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Индикатор для скролла вниз -->
+            <a href="#portfolio" class="hero-scroll-indicator" aria-label="Прокрутить вниз">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- Секция портфолио -->
+        <section id="portfolio" class="section portfolio-section py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold">Портфолио работ</h2>
+                <div class="row">
+                    <!-- Карточка 1 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="portfolio-card" itemscope itemtype="http://schema.org/Photograph">
+                            <span class="photo-badge badge-sale" aria-label="Акция - скидка 20%">Акция -20%</span>
+                            <div class="portfolio-image-wrapper">
+                                <img 
+                                    src="https://i.pinimg.com/736x/d0/1e/a6/d01ea63c1911c51aeb76bd54af106c3e.jpg" 
+                                    alt="Свадебная фотосессия в парке - молодожены держатся за руки у фонтана" 
+                                    class="portfolio-image"
+                                    itemprop="image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="portfolio-info">
+                                <h3 class="h5 mb-2" itemprop="name">Свадебная фотосессия в парке</h3>
+                                <div class="portfolio-rating mb-2" aria-label="Рейтинг: 4.8 из 5 звезд">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star-half-alt" aria-hidden="true"></i>
+                                    <span class="visually-hidden">4.8 из 5 звезд</span>
+                                </div>
+                                <p class="text-muted mb-3" itemprop="description">
+                                    Романтическая свадебная съёмка в парке с фонтанами. Полный день свадьбы: подготовка, выездная регистрация, банкет.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="current-price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                            <span itemprop="price">20 000</span> <span itemprop="priceCurrency">₽</span>
+                                        </span>
+                                        <span class="old-price ms-2" aria-label="Старая цена: 25 000 рублей">
+                                            25 000 ₽
+                                        </span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart me-1"></i> В корзину
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Карточка 2 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="portfolio-card" itemscope itemtype="http://schema.org/Photograph">
+                            <span class="photo-badge badge-new" aria-label="Новая услуга">Новинка</span>
+                            <div class="portfolio-image-wrapper">
+                                <img 
+                                    src="https://i.pinimg.com/736x/ba/be/32/babe32c1566ef7e7a066b088bf58b001.jpg" 
+                                    alt="Семейная фотосессия на закате - родители с двумя детьми на берегу озера" 
+                                    class="portfolio-image"
+                                    itemprop="image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="portfolio-info">
+                                <h3 class="h5 mb-2" itemprop="name">Семейная фотосессия на закате</h3>
+                                <div class="portfolio-rating mb-2" aria-label="Рейтинг: 5 из 5 звезд">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <span class="visually-hidden">5 из 5 звезд</span>
+                                </div>
+                                <p class="text-muted mb-3" itemprop="description">
+                                    Съёмка семьи на природе у озера во время заката. Работа с детьми, создание тёплых и живых кадров.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="current-price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                            <span itemprop="price">12 000</span> <span itemprop="priceCurrency">₽</span>
+                                        </span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart me-1"></i> В корзину
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Карточка 3 -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <article class="portfolio-card" itemscope itemtype="http://schema.org/Photograph">
+                            <span class="photo-badge badge-sale" aria-label="Акция - скидка 15%">Акция -15%</span>
+                            <div class="portfolio-image-wrapper">
+                                <img 
+                                    src="https://avatars.mds.yandex.net/i?id=42db1b666f29e80999b9c8b0668f0d1b_l-5330065-images-thumbs&n=13" 
+                                    alt="Портретная съемка в студии - женщина с естественным макияжем и мягким светом" 
+                                    class="portfolio-image"
+                                    itemprop="image"
+                                    loading="lazy"
+                                >
+                            </div>
+                            <div class="portfolio-info">
+                                <h3 class="h5 mb-2" itemprop="name">Портретная съёмка в студии</h3>
+                                <div class="portfolio-rating mb-2" aria-label="Рейтинг: 4.5 из 5 звезд">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="far fa-star" aria-hidden="true"></i>
+                                    <span class="visually-hidden">4 из 5 звезд</span>
+                                </div>
+                                <p class="text-muted mb-3" itemprop="description">
+                                    Индивидуальная портретная съёмка в профессиональной студии с 3 вариантами света. Идеально для LinkedIn.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <span class="current-price" itemprop="offers" itemscope itemtype="http://schema.org/Offer">
+                                            <span itemprop="price">6 800</span> <span itemprop="priceCurrency">₽</span>
+                                        </span>
+                                        <span class="old-price ms-2" aria-label="Старая цена: 8 000 рублей">
+                                            8 000 ₽
+                                        </span>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart me-1"></i> В корзину
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция галереи работ -->
+        <section id="gallery" class="section gallery-section py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold gallery-title">Галерея работ</h2>
+                <div class="row">
+                    <!-- Галерея изображений -->
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://avatars.mds.yandex.net/i?id=6fecabe1df7a9e4127a4a28d668a8a82_l-5425154-images-thumbs&n=13" 
+                                 alt="Портрет девушки в поле с цветами, естественный свет, летнее настроение" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Портрет в поле</h3>
+                                <p class="small mb-0">Естественный свет, летняя сессия</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://sun9-59.userapi.com/s/v1/ig2/gtFEtdx_Q8Bd1euezpmW_OBKCrN5j1jZ3sBgQ0K-jmVoNaO390N57O3QPmjGrTAIzq3TLWipW2c72fK8Tr5Y4PKl.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=1280x0" 
+                                 alt="Свадебный портрет пары в классическом стиле, черно-белая фотография" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Свадебный портрет</h3>
+                                <p class="small mb-0">Классический стиль, ч/б фото</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://img.freepik.com/free-photo/pretty-woman-portrait-outdoor_624325-1886.jpg?size=626&ext=jpg" 
+                                 alt="Женский портрет с цветами в волосах, крупный план, студийная съемка" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Женский портрет</h3>
+                                <p class="small mb-0">Крупный план, студийная съемка</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://img.freepik.com/premium-photo/businessman-with-success-business-outdoors-portrait-male-model-suit_265223-45974.jpg" 
+                                 alt="Портрет мужчины в городской среде, деловой стиль, контровой свет" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Деловой портрет</h3>
+                                <p class="small mb-0">Городская среда, контровой свет</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://i.pinimg.com/474x/24/67/63/246763b2ce0584ea91aefceaa5bee88e.jpg" 
+                                 alt="Семейная фотосессия на природе, родители с ребенком, золотой час" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Семейная фотосессия</h3>
+                                <p class="small mb-0">Золотой час, природная локация</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://avatars.mds.yandex.net/i?id=3eb2df767e744ff63cdbce05a59bc1e7_l-5478197-images-thumbs&n=13" 
+                                 alt="Портрет пары в студии, черный фон, эмоциональная съемка" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Портрет пары</h3>
+                                <p class="small mb-0">Черный фон, эмоциональная съемка</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/be/65/70/be6570684a476472f1db6d239f980abf.jpg" 
+                                 alt="Творческий портрет с использованием света и тени" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Творческий портрет</h3>
+                                <p class="small mb-0">Игра света и тени</p>
+                            </div>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-3 mb-4">
+                        <figure class="gallery-item">
+                            <img src="https://i.pinimg.com/736x/8b/6b/3a/8b6b3ae1823dadf13a59b5f45a5814c7.jpg" 
+                                 alt="Портрет в студии с профессиональным светом" 
+                                 class="gallery-image"
+                                 loading="lazy">
+                            <div class="gallery-overlay">
+                                <h3 class="h5">Студийный портрет</h3>
+                                <p class="small mb-0">Профессиональный свет</p>
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция преимуществ с адаптивной сеткой -->
+        <section id="advantages" class="section advantages-section py-5" aria-labelledby="advantages-heading">
+            <div class="container">
+                <h2 id="advantages-heading" class="text-center mb-5 display-5 fw-bold">Почему выбирают меня</h2>
+                <p class="text-center text-muted mb-5 mx-auto" style="max-width: 700px;">
+                    Профессиональный подход к каждой фотосессии и внимание к деталям
+                </p>
+                
+                <div class="advantages-grid">
+                    <!-- Карточка 1 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-award advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Профессионализм</h3>
+                                <p class="advantage-text text-muted">
+                                    Более 7 лет опыта в фотографии. Постоянно повышаю квалификацию на профессиональных курсах и воркшопах.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                    
+                    <!-- Карточка 2 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-heart advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Индивидуальный подход</h3>
+                                <p class="advantage-text text-muted">
+                                    Каждая съёмка тщательно планируется. Учитываю ваши пожелания, характер и создаю комфортную атмосферу.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                    
+                    <!-- Карточка 3 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-rocket advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Быстрая обработка</h3>
+                                <p class="advantage-text text-muted">
+                                    Предоставление готовых фотографий в течение 7-14 дней. Срочная обработка доступна за дополнительную плату.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                    
+                    <!-- Карточка 4 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-camera advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Профессиональная техника</h3>
+                                <p class="advantage-text text-muted">
+                                    Работаю на профессиональной технике Canon и использую качественное световое оборудование.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                    
+                    <!-- Карточка 5 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-users advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Работа с людьми</h3>
+                                <p class="advantage-text text-muted">
+                                    Умею находить подход к каждому клиенту, включая детей и людей, стесняющихся камеры.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                    
+                    <!-- Карточка 6 -->
+                    <article class="advantage-card" data-touch-device="false">
+                        <div class="advantage-card-inner">
+                            <div class="advantage-icon-wrapper">
+                                <i class="fas fa-medal advantage-icon" aria-hidden="true"></i>
+                            </div>
+                            <div class="advantage-content">
+                                <h3 class="advantage-title h4">Гарантия качества</h3>
+                                <p class="advantage-text text-muted">
+                                    Гарантирую высокое качество всех фотографий. Если что-то не понравится - переделаю бесплатно.
+                                </p>
+                            </div>
+                            <div class="advantage-hover-overlay"></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция о фотографе -->
+        <section id="about" class="section py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold">О фотографе</h2>
+                <div class="row align-items-center">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <img src="https://avatars.mds.yandex.net/i?id=09861cb94d5a2b1b769c872a2807f417_sr-5169470-images-thumbs&n=13" 
+                             alt="Портрет фотографа Екатерины Волковой" 
+                             class="about-image">
+                    </div>
+                    <div class="col-md-8">
+                        <p class="lead">Привет! Меня зовут Екатерина, и я профессиональный фотограф с более чем 7-летним опытом.</p>
+                        <p>Я специализируюсь на портретной, свадебной и семейной фотографии. Для меня важно не просто сделать технически правильные снимки, а передать эмоции, характер и историю каждого человека.</p>
+                        <p>В своей работе я использую профессиональную технику Canon и световое оборудование, что позволяет получать качественные результаты в любых условиях.</p>
+                        <p>Моя цель — создавать фотографии, которые будут радовать вас и ваших близких долгие годы, сохраняя самые важные моменты вашей жизни.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция услуг -->
+        <section id="services" class="section bg-light py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold">Услуги и цены</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h4">Стандартная фотосессия</h3>
+                                <h4 class="text-primary">8 000 ₽</h4>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Длительность: 1,5 часа</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>20 обработанных фотографий</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>2-3 локации</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Рекомендации по образам</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Срок обработки: 10 дней</li>
+                                </ul>
+                                <a href="#contact" class="btn btn-primary w-100">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h4">Расширенная фотосессия</h3>
+                                <h4 class="text-primary">15 000 ₽</h4>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Длительность: 3 часа</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>50 обработанных фотографий</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Неограниченное число локаций</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Помощь в создании образов</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Срок обработки: 14 дней</li>
+                                </ul>
+                                <a href="#contact" class="btn btn-primary w-100">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 shadow-sm border-primary">
+                            <div class="card-body">
+                                <h3 class="card-title h4">Свадебная съёмка</h3>
+                                <h4 class="text-primary">25 000 ₽</h4>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Полный день свадьбы (до 10 часов)</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Более 500 обработанных фото</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Предсвадебная консультация</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Подарочный альбом 30x30</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Срок обработки: 30 дней</li>
+                                </ul>
+                                <a href="#contact" class="btn btn-primary w-100">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция отзывов -->
+        <section class="section py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold">Отзывы клиентов</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <article class="review-card">
+                            <div class="review-header mb-3">
+                                <h3 class="h5 mb-1">Анна и Сергей</h3>
+                                <div class="text-warning">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <span class="visually-hidden">Рейтинг: 5 из 5 звезд</span>
+                                </div>
+                            </div>
+                            <p class="text-muted">"Спасибо Екатерине за прекрасные свадебные фотографии! Она не просто фотограф, а настоящий профессионал, который умеет создать комфортную атмосферу и поймать самые искренние эмоции. Результат превзошёл все ожидания!"</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <article class="review-card">
+                            <div class="review-header mb-3">
+                                <h3 class="h5 mb-1">Мария</h3>
+                                <div class="text-warning">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <span class="visually-hidden">Рейтинг: 5 из 5 звезд</span>
+                                </div>
+                            </div>
+                            <p class="text-muted">"Заказывали семейную фотосессию с двумя детьми. Екатерина нашла подход даже к нашему непоседливому трёхлетке! Фотографии получились живыми, естественными и очень тёплыми. Обязательно обратимся ещё!"</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <article class="review-card">
+                            <div class="review-header mb-3">
+                                <h3 class="h5 mb-1">Дмитрий</h3>
+                                <div class="text-warning">
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star" aria-hidden="true"></i>
+                                    <i class="fas fa-star-half-alt" aria-hidden="true"></i>
+                                    <span class="visually-hidden">Рейтинг: 4.5 из 5 звезд</span>
+                                </div>
+                            </div>
+                            <p class="text-muted">"Нужны были профессиональные фотографии для портфолио. Екатерина предложила несколько интересных идей для съёмки, помогла с выбором локации. Результатом очень доволен - фотографии получились именно такими, как я хотел."</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ КОНТАКТОВ - ОПТИМИЗИРОВАНА ДЛЯ МОБИЛЬНЫХ -->
+        <section id="contact" class="section py-5 bg-dark text-light">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold contact-title">Связаться со мной</h2>
+                <p class="text-center text-muted mb-4 contact-subtitle">
+                    Заполните форму ниже и я свяжусь с вами в течение 24 часов
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="contact-form-card">
+                            <form id="contactForm" novalidate>
+                                <!-- Имя -->
+                                <div class="mb-4">
+                                    <label for="name" class="form-label contact-label">
+                                        <i class="fas fa-user me-2"></i>Ваше имя *
+                                    </label>
+                                    <input 
+                                        type="text" 
+                                        class="form-control contact-input" 
+                                        id="name" 
+                                        placeholder="Введите ваше имя"
+                                        required
+                                        data-validation="name"
+                                        minlength="2"
+                                    >
+                                    <div class="valid-feedback contact-feedback-success">
+                                        Отлично! Имя подходит
+                                    </div>
+                                    <div class="invalid-feedback contact-feedback-error">
+                                        Пожалуйста, введите ваше имя (минимум 2 символа)
+                                    </div>
+                                </div>
+                                
+                                <!-- Email -->
+                                <div class="mb-4">
+                                    <label for="email" class="form-label contact-label">
+                                        <i class="fas fa-envelope me-2"></i>Email *
+                                    </label>
+                                    <input 
+                                        type="email" 
+                                        class="form-control contact-input" 
+                                        id="email" 
+                                        placeholder="example@mail.ru"
+                                        required
+                                        data-validation="email"
+                                    >
+                                    <div class="valid-feedback contact-feedback-success">
+                                        Email корректен
+                                    </div>
+                                    <div class="invalid-feedback contact-feedback-error">
+                                        Пожалуйста, введите корректный email (например, example@mail.ru)
+                                    </div>
+                                </div>
+                                
+                                <!-- Телефон -->
+                                <div class="mb-4">
+                                    <label for="phone" class="form-label contact-label">
+                                        <i class="fas fa-phone me-2"></i>Телефон (опционально)
+                                    </label>
+                                    <input 
+                                        type="tel" 
+                                        class="form-control contact-input" 
+                                        id="phone" 
+                                        placeholder="+7 (999) 123-45-67"
+                                        data-validation="phone"
+                                        pattern="^(\+7|8)?[\s\-]?\(?[0-9]{3}\)?[\s\-]?[0-9]{3}[\s\-]?[0-9]{2}[\s\-]?[0-9]{2}$"
+                                    >
+                                    <div class="valid-feedback contact-feedback-success">
+                                        Номер телефона в правильном формате
+                                    </div>
+                                    <div class="invalid-feedback contact-feedback-error">
+                                        Введите номер в формате +7 (999) 123-45-67
+                                    </div>
+                                    <small class="form-text text-muted mt-1 d-block">
+                                        Мы перезвоним вам для уточнения деталей
+                                    </small>
+                                </div>
+                                
+                                <!-- Тип съемки -->
+                                <div class="mb-4">
+                                    <label for="service" class="form-label contact-label">
+                                        <i class="fas fa-camera me-2"></i>Тип съёмки
+                                    </label>
+                                    <select class="form-select contact-input" id="service">
+                                        <option value="" selected>Выберите тип съёмки</option>
+                                        <option value="wedding">Свадебная съёмка</option>
+                                        <option value="family">Семейная фотосессия</option>
+                                        <option value="portrait">Портретная съёмка</option>
+                                        <option value="corporate">Корпоративная съёмка</option>
+                                        <option value="other">Другое</option>
+                                    </select>
+                                </div>
+                                
+                                <!-- Сообщение -->
+                                <div class="mb-4">
+                                    <label for="message" class="form-label contact-label">
+                                        <i class="fas fa-comment me-2"></i>Сообщение *
+                                    </label>
+                                    <textarea 
+                                        class="form-control contact-input" 
+                                        id="message" 
+                                        rows="4" 
+                                        placeholder="Расскажите о вашем проекте, пожеланиях и датах..."
+                                        required
+                                        data-validation="message"
+                                        minlength="10"
+                                    ></textarea>
+                                    <div class="d-flex justify-content-between align-items-center mt-1">
+                                        <small class="form-text text-muted">
+                                            Минимум 10 символов
+                                        </small>
+                                        <span class="message-counter text-muted small">
+                                            <span id="current-chars">0</span>/<span id="max-chars">500</span>
+                                        </span>
+                                    </div>
+                                    <div class="valid-feedback contact-feedback-success">
+                                        Сообщение готово к отправке
+                                    </div>
+                                    <div class="invalid-feedback contact-feedback-error">
+                                        Пожалуйста, напишите ваше сообщение (минимум 10 символов)
+                                    </div>
+                                </div>
+                                
+                                <!-- Согласие на обработку данных -->
+                                <div class="mb-4 form-check">
+                                    <input 
+                                        type="checkbox" 
+                                        class="form-check-input" 
+                                        id="privacyPolicy" 
+                                        required
+                                    >
+                                    <label class="form-check-label text-muted small" for="privacyPolicy">
+                                        Я соглашаюсь на обработку моих персональных данных и принимаю 
+                                        <a href="#" class="text-light" style="text-decoration: underline;">политику конфиденциальности</a>
+                                    </label>
+                                    <div class="invalid-feedback contact-feedback-error">
+                                        Необходимо принять условия
+                                    </div>
+                                </div>
+                                
+                                <!-- Кнопка отправки -->
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-primary contact-submit-btn">
+                                        <i class="fas fa-paper-plane me-2"></i>Отправить сообщение
+                                    </button>
+                                    <button type="button" class="btn btn-outline-light quick-contact-btn" data-service="wedding">
+                                        <i class="fas fa-ring me-2"></i>Быстрая заявка на свадьбу
+                                    </button>
+                                </div>
+                                
+                                <!-- Индикатор отправки -->
+                                <div class="mt-3 text-center">
+                                    <div class="spinner-border text-light d-none" role="status" id="submitSpinner">
+                                        <span class="visually-hidden">Отправка...</span>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <!-- Успешное сообщение (скрыто по умолчанию) -->
+                            <div class="alert alert-success mt-3 d-none" role="alert" id="successMessage">
+                                <i class="fas fa-check-circle me-2"></i>
+                                <strong>Спасибо!</strong> Ваше сообщение отправлено. Я свяжусь с вами в течение 24 часов.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Контактная информация -->
+                <div class="row mt-5 contact-info-row">
+                    <div class="col-md-3 col-6 mb-4">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i class="fas fa-phone contact-icon"></i>
+                            </div>
+                            <h4 class="contact-item-title mt-3">Телефон</h4>
+                            <a href="tel:+79123456789" class="contact-item-link">+7 (912) 345-67-89</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-4">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i class="fas fa-envelope contact-icon"></i>
+                            </div>
+                            <h4 class="contact-item-title mt-3">Email</h4>
+                            <a href="mailto:hello@photography.ru" class="contact-item-link">hello@photography.ru</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-4">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i class="fas fa-map-marker-alt contact-icon"></i>
+                            </div>
+                            <h4 class="contact-item-title mt-3">Адрес студии</h4>
+                            <p class="contact-item-text">г. Москва, ул. Фотографов, д. 10</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-4">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <i class="fas fa-clock contact-icon"></i>
+                            </div>
+                            <h4 class="contact-item-title mt-3">Часы работы</h4>
+                            <p class="contact-item-text">Пн-Пт: 10:00 - 20:00</p>
+                            <p class="contact-item-text">Сб-Вс: по договорённости</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Социальные сети -->
+                <div class="text-center mt-4">
+                    <h5 class="mb-3">Я в соцсетях</h5>
+                    <div class="social-links">
+                        <a href="#" class="btn btn-outline-light btn-social me-2" aria-label="Instagram" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-social me-2" aria-label="VK" title="ВКонтакте">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-social me-2" aria-label="Telegram" title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-social" aria-label="WhatsApp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-logo h2 mb-3">Фото<span style="color: var(--cta-color);">Графия</span></div>
+                    <p class="text-muted">Профессиональная фотосъёмка портретов, семейных и свадебных мероприятий. Запечатлеваю ваши эмоции и важные моменты жизни.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="btn btn-outline-light btn-sm me-2" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm me-2" aria-label="VK">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm me-2" aria-label="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+ 
+                </div>
+            </div>
+            <hr class="bg-secondary my-4">
+            <div class="text-center text-muted">
+                <p>&copy; <span id="current-year">2023</span> Фотограф Екатерина Волкова. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
